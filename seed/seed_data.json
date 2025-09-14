@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "name": "Admin",
+      "email": "admin@saadallah.com",
+      "password": "Admin@123",
+      "role": "admin"
+    },
+    {
+      "name": "SaaD Foods",
+      "email": "seller@saadallah.com",
+      "password": "Seller@123",
+      "role": "seller"
+    },
+    {
+      "name": "Super ElNokhba",
+      "email": "customer@saadallah.com",
+      "password": "Customer@123",
+      "role": "customer"
+    }
+  ]
+}
